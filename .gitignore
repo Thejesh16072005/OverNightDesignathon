@@ -24,6 +24,10 @@ automation/artifacts/*.html
 automation/artifacts/*-timeline.json
 automation/artifacts/*-axe.json
 automation/artifacts/*-dom.html
+automation/artifacts/playwright-results.json
+
+# TypeScript build metadata
+*.tsbuildinfo
 
 # OS and IDE
 .vscode/
