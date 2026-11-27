@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Build outputs
+bin/
+obj/
+*.db
+
+# Environment secrets
+.env
+.env.*
+*.user
+secrets.json
+
+# Playwright generated artifacts
+automation/artifacts/test-results/
+automation/artifacts/playwright-report/
+automation/artifacts/*.png
+automation/artifacts/*.html
+automation/artifacts/*-timeline.json
+automation/artifacts/*-axe.json
+automation/artifacts/*-dom.html
+
+# OS and IDE
+.vscode/
+.DS_Store
+Thumbs.db

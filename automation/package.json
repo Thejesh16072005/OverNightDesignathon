@@ -1,0 +1,1 @@
+{"name":"persona-ux-playwright","private":true,"scripts":{"test":"playwright test","test:headed":"playwright test --headed","install:browsers":"playwright install chromium"},"dependencies":{"@playwright/test":"latest","@axe-core/playwright":"latest","@types/node":"^24.10.1"},"devDependencies":{"typescript":"latest","@types/node":"latest"}}
